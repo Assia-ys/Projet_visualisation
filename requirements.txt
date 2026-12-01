@@ -1,0 +1,14 @@
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.18.0
+duckdb>=0.10.0
+fastmcp>=0.4.0
+mcp>=1.0.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-mcp-adapters>=0.1.0
+langgraph>=0.2.62
+streamlit>=1.35.0
+nest-asyncio>=1.6.0
+ipykernel>=6.29.0
